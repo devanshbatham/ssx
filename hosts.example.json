@@ -1,0 +1,24 @@
+{
+  "default_user": "root",
+  "options": {
+    "accept_new_host_key": true,
+    "strict_host_key_checking": "ask",
+    "known_hosts_file": "~/.ssh/known_hosts",
+    "default_identity_file": "~/.ssh/id_ed25519"
+  },
+  "hosts": [
+    {
+      "name": "web1",
+      "address": "10.0.0.10",
+      "port": 22,
+      "identity_file": "~/.ssh/id_ed25519",
+      "last_login": "2026-02-06T21:33:12Z"
+    },
+    {
+      "name": "db1",
+      "address": "db1.internal",
+      "user": "root",
+      "proxy_jump": "bastion"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Binaries
+/ssx
+/ssx.exe
+/bin/
+*.exe
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
